@@ -7,5 +7,5 @@ C++: gcc 9.2.0 (Ofast and static)
 ### GetPossibleMoves() benchmark:
 GetPossibleMoves() will be called on random game states until time runs out.  
 Time to run: 10s.  
-Java:-----478.714 times.  
-C++:---5.148.558 times. Over 10 times faster!  
+Java(v20.2.2):-----478.714 times.  
+C++(v0.1):--------5.148.558 times. Over 10 times faster!  
