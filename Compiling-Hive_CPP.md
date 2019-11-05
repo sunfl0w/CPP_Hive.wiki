@@ -2,6 +2,18 @@
 
 I highly recommend using Linux for development, but Windows should work as well. If you have any problems compiling you should inform me to get support.
 
+The compiled client will only run on the OS it was compiled on! So Linux is your only option to get a client to run on the system of the Software-Challenge Germany. After compilation the client is completely self sufficient.
+
+To get the client running on the system of the SCG you need to upload a start.sh with the client. This file might look like this: 
+``` 
+#!/bin/sh
+chmod +x CPP_Hive_Client
+./CPP_Hive_Client "$@"
+```
+
+Note that you should only upload the optimized binary, which you will get by compiling in release mode.
+You may also edit the compile options in the ```CMakeLists.txt```. See for yourself what works best. 
+
 ### What you need for compilation:
 * A code editor or IDE. I personally use VS_Code.
 * A C++ compiler. I use gcc on Linux.
