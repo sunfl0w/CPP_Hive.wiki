@@ -1,4 +1,4 @@
-# Benchmarks and Performance
+# Benchmarks and Performance (Attention! Benchmark has to be redone. I dis an oopsie)
 
 System specifications: CPU: Ryzen 5 2600 @ 4.05GHz; RAM: 2*8GB @ 3400MHz.  
 Java: OpenJDK11  
