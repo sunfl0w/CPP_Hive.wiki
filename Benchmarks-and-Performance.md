@@ -9,4 +9,4 @@ GetPossibleMoves() will be called on random game states until time runs out.
 The benchmark is not 100% the same in the two implementations. Take all results with a huge grain of salt.  
 Time to run: 10s.  
 
-![Chart not found](https://www.dropbox.com/s/odu39omow7unt52/GPM_Benchmark.png?dl=0)
+![Chart not found](https://imgur.com/rcdcgU2)
