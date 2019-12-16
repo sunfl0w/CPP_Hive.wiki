@@ -12,7 +12,8 @@ chmod +x CPP_Hive_Client
 ```
 
 Note that you should only upload the optimized binary, which you will get by compiling in release mode.
-You may also edit the compile options in the ```CMakeLists.txt```. See for yourself what works best. 
+You may also edit the compile options in the ```CMakeLists.txt```. See for yourself what works best.
+Some options are there by default, those are options that should work on all machines. I would also recommend ```-march=<arch>``` for optimizations targeting a specified arch. ```-march=native``` will work on your machine, but should not work on the server of the SC, use it only for testing! For the server use ```-march=broadwell``` to archive maximum optimization, as the server runs on an Intel Xeon E5-2620 v4.
 
 ### What you need for compilation:
 * A code editor or IDE. I personally use VS_Code.
