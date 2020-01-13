@@ -62,3 +62,5 @@ chmod +x CPP_Hive_Client
 python Starter.py "$@"
 ```
 
+### Python and code completion
+The generated wrapper may not give your IDE or code editor enough information to auto complete your code. This is a bummer and might be fixed a the end of January by the SWIG developers. The Python methods are exactly the same as the the equivalent C++ ones and also have the same name. So calling ```gameState.GetPossibleMoves()``` is also valid in python. In C++ this will return a vector, in python a list of moves.
