@@ -32,7 +32,7 @@ Some optimization options will not work when interfacing the Hive library from S
 
 ### Alternatively you could also use the VS Code tasks that are provided with the source.
 
-The build will produce a shared library which can be found in ```CPP_Hive/bin```.
+The build will produce a static shared library which can be found in ```CPP_Hive/bin```.
 
 ### The shared library is now built and can be used directly in C++.
 
@@ -40,7 +40,7 @@ The build will produce a shared library which can be found in ```CPP_Hive/bin```
 
 # Using CPP_Hive in C++
 
-In the folder ```hive_client_extensions``` is a folder called ```cpp```. The files in this folder make up a client that plays random moves. Compile these files while linking the shared library compiled before. Do this in a different folder, by this I mean you should create a new project for this. Alternatively you could also compile a client directly by using all C++ sources and includes directly to crate an executable. Your choice really.
+In the folder ```hive_client_extensions``` is a folder called ```cpp```. The files in this folder make up a client that plays random moves. Compile these files while linking the shared library compiled before. Do this in a different folder, by this I mean you should create a new project for this. Alternatively you could also compile a client directly by using all C++ sources and includes directly to crate an executable. Your choice really. The client should be compiled with the ```-static``` flag to be self sufficient on the system of the SCG.
 
 To get the a C++ client running on the system of the SCG you need to upload a start.sh with the client executable. This file might look like this: 
 ``` 
