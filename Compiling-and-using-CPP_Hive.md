@@ -49,6 +49,12 @@ chmod +x CPP_Hive_Client
 ./CPP_Hive_Client "$@"
 ```
 
+To get the a Python client running on the system of the SCG you need to upload a start.sh with the client files and the Hive library that was compiled. This file might look like this: 
+``` 
+#!/bin/sh
+python Starter.py "$@"
+```
+
 
 # Using CPP_Hive in Python
 
