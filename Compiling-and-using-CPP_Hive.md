@@ -60,6 +60,7 @@ To get the a Python client running on the system of the SCG you need to upload a
 python3 <ZippedFolder>/Starter.py "$@"
 ```
 Select the shell script as the file the SGC system should start.
+Warning!: Make sure that python 3 is linked!
 
 # Quick note about stderr and stdout
 Both streams might not work depending on the system of the SCG. The Python client streams might also be out of order.
