@@ -47,6 +47,7 @@ To get the a C++ client running on the system of the SCG you need to upload a st
 chmod +x <ZippedFolder>/CPP_Hive_Client
 ./<ZippedFolder>/CPP_Hive_Client "$@"
 ```
+Select the shell script as the file the SGC system should start.
 
 # Using CPP_Hive in Python
 
@@ -58,6 +59,7 @@ To get the a Python client running on the system of the SCG you need to upload a
 #!/bin/sh
 python3 <ZippedFolder>/Starter.py "$@"
 ```
+Select the shell script as the file the SGC system should start.
 
 # Quick note about stderr and stdout
 Both streams might not work depending on the system of the SCG. The Python client streams might also be out of order.
