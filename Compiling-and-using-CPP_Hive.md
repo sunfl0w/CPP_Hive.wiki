@@ -39,7 +39,7 @@ The build will produce a static shared library which can be found in ```CPP_Hive
 
 # Using CPP_Hive in C++
 
-In the folder ```hive_client_extensions``` is a folder called ```cpp```. The files in this folder make up a client that plays random moves. Compile these files while linking the shared library compiled before. Do this in a different folder, by this I mean you should create a new project for this. Alternatively you could also compile a client directly by using all C++ sources and includes directly to crate an executable. Your choice really. The client should be compiled with the ```-static``` flag to be self sufficient on the system of the SCG.
+In the folder ```hive_client_extensions``` is a folder called ```cpp```. The files in this folder make up a client that plays random moves. Compile these files while linking the shared library compiled before. Do this in a different folder, by this I mean you should create a new project for this with a new cmake file. Alternatively you could also compile a client directly by using all C++ sources and includes directly to crate an executable. Your choice really. The client should be compiled with the ```-static``` flag to be self sufficient on the system of the SCG. Optimizations may also be done while compiling. An example of a cmake file for pure C++ Clients may be found in the folder ```hive_client_extensions```.
 
 To get the a C++ client running on the system of the SCG you need to upload a start.sh with the client executable in a zipped folder. This file might look like this: 
 ``` 
@@ -52,7 +52,7 @@ Select the shell script as the file the SGC system should start.
 # Using CPP_Hive in Python
 
 To do this you first need to install SWIG.
-In the folder ```hive_client_extensions``` is a folder called ```python```. The files in this folder make up a client that plays random moves. Open the ```CPP_Hive``` folder in a Console an generate Python wrappers for the CPP_Hive library by running this command: ```swig -c++ -python -py3 -wall -doxygen swig.i```. This will create a ```Hive.py```, this module will be imported by the files of the random player and a ```swig_wrap.cxx```. Add this file to the ```sourcelist.cmake```. Compile the CPP_Hive library. You might now create a new folder/project outside of CPP_Hive. Copy the compiled library, the example client files and the ```Hive.py``` file to this new folder. Rename the library to ```_Hive.so```. To start the client simply run: ```python Starter.py```.
+In the folder ```hive_client_extensions``` is a folder called ```python```. The files in this folder make up a client that plays random moves. Open the ```CPP_Hive``` folder in a Console an generate Python wrappers for the CPP_Hive library by running this command: ```swig -c++ -python -py3 -wall -doxygen swig.i```. This will create a ```Hive.py```, this module will be imported by the files of the random player and a ```swig_wrap.cxx```. Add this file to the ```sourcelist.cmake```. Compile the CPP_Hive library with the cmake file provided in the repo. You might now create a new folder/project outside of CPP_Hive. Copy the compiled library, the example client files and the ```Hive.py``` file to this new folder. Rename the library to ```_Hive.so```. To start the client simply run: ```python Starter.py```.
 
 To get the a Python client running on the system of the SCG you need to upload a start.sh with the client files and the Hive library that was compiled in a zipped folder. This file might look like this: 
 ``` 
