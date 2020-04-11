@@ -15,4 +15,4 @@ Time to run: 10s.
 ### Perft5 benchmark:
 Like a perft benchmark in chess.
 
-![Chart not found](https://i.imgur.com/fd9lqBY.png)
+![Chart not found](https://i.imgur.com/F6rdvCY.png)
