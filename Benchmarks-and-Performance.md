@@ -11,3 +11,8 @@ The benchmark is not 100% the same in the two implementations. Take all results 
 Time to run: 10s.  
 
 ![Chart not found](https://i.imgur.com/qPGwhZM.png)
+
+### Perft5 benchmark:
+Like a perft benchmark in chess.
+
+![Chart not found](https://i.imgur.com/fd9lqBY.png)
